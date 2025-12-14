@@ -1,0 +1,31 @@
+body{
+    margin: 20px;
+}
+
+.chat{
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius: 16px;
+    display: inline-block;
+}
+
+.msg{
+    background-color: dodgerblue;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 16px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+
+#button{
+
+    background-color: black;
+    color: aqua;
+    border-radius: 16px;
+    margin-left: 8px;
+}
+
+
+
